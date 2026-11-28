@@ -14,12 +14,12 @@ This project explores CNN-based image classification to automatically identify p
 
 3. Objectives
 
-- To understand image classification using Deep Learning.
-- To collect and organize potato leaf image datasets.
-- To perform image preprocessing and resizing.
-- To build a CNN model for image classification.
-- To train and evaluate the model.
-- To classify potato leaves into three categories.
+ -To understand image classification using Deep Learning.
+ -To collect and organize potato leaf image datasets.
+ -To perform image preprocessing and resizing.
+ -To build a CNN model for image classification.
+ -To train and evaluate the model.
+ -To classify potato leaves into three categories.
 
 4. Dataset Description
 
